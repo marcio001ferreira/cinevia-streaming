@@ -7,11 +7,11 @@ A **Cinevia** é uma plataforma de streaming por assinatura que reúne filmes e 
 
 ## Integrantes
 
-- Pedro Paulo Paschoal Cosme
-- Luis Gustavo Battistini Guimarães
-- Fábio Raime Denipóti
-- Endrel de Sousa Lima
-- Márcio Otávio Lopes Ferreira
+- Pedro Paulo Paschoal Cosme - RA 312512072
+- Luis Gustavo Battistini Guimarães - RA 312510431
+- Fábio Raime Denipóti - RA 312510171
+- Endrel de Sousa Lima - RA 312510965
+- Márcio Otávio Lopes Ferreira - RA 312510010
 
 ## Resumo da entrega
 
@@ -139,3 +139,11 @@ Itens fora do escopo desta entrega:
 - Relatório separado de administração e segurança do banco.
 
 Os arquivos `.dump`, `.backup` e `.bak` estão no `.gitignore`, pois backups podem conter dados reais.
+
+## Colaboração e papel dos integrantes
+
+- Márcio Otávio Lopes Ferreira - Elaboração de Consultas DQL e Documentação Final
+- Endrel de Souza Lima - Elaboração e Teste de Consultas DQL e Apresentação
+- Fábio Raime Denipóti - Elaboração e Atualização do Github, Desenvolvimento do DDL
+- Luís Gustavo Batistini - Criação do Modelo DER e Inserções DML
+- Pedro Paulo Paschoal Cosme - Criação da Proposta Cinevia e do Modelo Conceitual DER
