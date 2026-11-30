@@ -7,11 +7,11 @@ A **Cinevia** é uma plataforma de streaming por assinatura que reúne filmes e 
 
 ## Integrantes
 
-- Pedro Paulo Paschoal Cosme
-- Luis Gustavo Battistini Guimarães
-- Fábio Raime Denipóti
-- Endrel de Sousa Lima
-- Márcio Otávio Lopes Ferreira
+- Pedro Paulo Paschoal Cosme - RA 312512072
+- Luis Gustavo Battistini Guimarães - RA 312510431
+- Fábio Raime Denipóti - RA 312510171
+- Endrel de Sousa Lima - RA 312510965
+- Márcio Otávio Lopes Ferreira - RA 312510010
 
 ## Resumo da entrega
 
