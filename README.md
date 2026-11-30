@@ -139,3 +139,11 @@ Itens fora do escopo desta entrega:
 - Relatório separado de administração e segurança do banco.
 
 Os arquivos `.dump`, `.backup` e `.bak` estão no `.gitignore`, pois backups podem conter dados reais.
+
+## Colaboração e papel dos integrantes
+
+- Márcio Otávio Lopes Ferreira - Elaboração de Consultas DQL e Documentação Final
+- Endrel de Souza Lima - Elaboração e Teste de Consultas DQL e Apresentação
+- Fábio Raime Denipóti - Elaboração e Atualização do Github, Desenvolvimento do DDL
+- Luís Gustavo Batistini - Criação do Modelo DER e Inserções DML
+- Pedro Paulo Paschoal Cosme - Criação da Proposta Cinevia e do Modelo Conceitual DER
